@@ -1,0 +1,19 @@
+day,time,subject,teacher,room
+Monday,09:00,Math,Ardak A.A.,101
+Monday,10:40,Physics,Bekzat B.B.,205
+Monday,12:20,English,Aigerim V.V.,310
+Monday,14:00,PE,Nurlan F.F.,Gym
+Tuesday,09:00,Programming,Dauren D.D.,Lab1
+Tuesday,10:40,Math,Ardak A.A.,101
+Tuesday,14:00,History,Akmaral E.E.,208
+Wednesday,09:00,Physics,Bekzat B.B.,205
+Wednesday,10:40,Programming,Dauren D.D.,Lab1
+Wednesday,12:20,PE,Nurlan F.F.,Gym
+Wednesday,14:00,Math,Ardak A.A.,101
+Thursday,09:00,English,Aigerim V.V.,310
+Thursday,10:40,History,Akmaral E.E.,208
+Thursday,12:20,Math,Ardak A.A.,101
+Thursday,14:00,Programming,Dauren D.D.,Lab1
+Friday,09:00,Programming,Dauren D.D.,Lab1
+Friday,10:40,Physics,Bekzat B.B.,205
+Friday,14:00,English,Aigerim V.V.,310

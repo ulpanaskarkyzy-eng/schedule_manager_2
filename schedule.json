@@ -1,0 +1,138 @@
+{
+  "Monday": [
+    {
+      "day": "Monday",
+      "time": "09:00",
+      "subject": "Math",
+      "teacher": "Ardak A.A.",
+      "room": "101"
+    },
+    {
+      "day": "Monday",
+      "time": "10:40",
+      "subject": "Physics",
+      "teacher": "Bekzat B.B.",
+      "room": "205"
+    },
+    {
+      "day": "Monday",
+      "time": "12:20",
+      "subject": "English",
+      "teacher": "Aigerim V.V.",
+      "room": "310"
+    },
+    {
+      "day": "Monday",
+      "time": "14:00",
+      "subject": "PE",
+      "teacher": "Nurlan F.F.",
+      "room": "Gym"
+    }
+  ],
+  "Tuesday": [
+    {
+      "day": "Tuesday",
+      "time": "09:00",
+      "subject": "Programming",
+      "teacher": "Dauren D.D.",
+      "room": "Lab1"
+    },
+    {
+      "day": "Tuesday",
+      "time": "10:40",
+      "subject": "Math",
+      "teacher": "Ardak A.A.",
+      "room": "101"
+    },
+    {
+      "day": "Tuesday",
+      "time": "14:00",
+      "subject": "History",
+      "teacher": "Akmaral E.E.",
+      "room": "208"
+    }
+  ],
+  "Wednesday": [
+    {
+      "day": "Wednesday",
+      "time": "09:00",
+      "subject": "Physics",
+      "teacher": "Bekzat B.B.",
+      "room": "205"
+    },
+    {
+      "day": "Wednesday",
+      "time": "10:40",
+      "subject": "Programming",
+      "teacher": "Dauren D.D.",
+      "room": "Lab1"
+    },
+    {
+      "day": "Wednesday",
+      "time": "12:20",
+      "subject": "PE",
+      "teacher": "Nurlan F.F.",
+      "room": "Gym"
+    },
+    {
+      "day": "Wednesday",
+      "time": "14:00",
+      "subject": "Math",
+      "teacher": "Ardak A.A.",
+      "room": "101"
+    }
+  ],
+  "Thursday": [
+    {
+      "day": "Thursday",
+      "time": "09:00",
+      "subject": "English",
+      "teacher": "Aigerim V.V.",
+      "room": "310"
+    },
+    {
+      "day": "Thursday",
+      "time": "10:40",
+      "subject": "History",
+      "teacher": "Akmaral E.E.",
+      "room": "208"
+    },
+    {
+      "day": "Thursday",
+      "time": "12:20",
+      "subject": "Math",
+      "teacher": "Ardak A.A.",
+      "room": "101"
+    },
+    {
+      "day": "Thursday",
+      "time": "14:00",
+      "subject": "Programming",
+      "teacher": "Dauren D.D.",
+      "room": "Lab1"
+    }
+  ],
+  "Friday": [
+    {
+      "day": "Friday",
+      "time": "09:00",
+      "subject": "Programming",
+      "teacher": "Dauren D.D.",
+      "room": "Lab1"
+    },
+    {
+      "day": "Friday",
+      "time": "10:40",
+      "subject": "Physics",
+      "teacher": "Bekzat B.B.",
+      "room": "205"
+    },
+    {
+      "day": "Friday",
+      "time": "14:00",
+      "subject": "English",
+      "teacher": "Aigerim V.V.",
+      "room": "310"
+    }
+  ]
+}
